@@ -444,10 +444,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#create-a-new-project" class="md-nav__link">
+  <a href="#create-a-project" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Create a new project
+        Create a project
       
     </span>
   </a>
@@ -466,10 +466,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#switch-between-projects" class="md-nav__link">
+  <a href="#switch-projects" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Switch between projects
+        Switch projects
       
     </span>
   </a>
@@ -488,10 +488,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#delete-a-project" class="md-nav__link">
+  <a href="#remove-a-project-from-the-active-list" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Delete a project
+        Remove a project from the active list
       
     </span>
   </a>
@@ -499,10 +499,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dataset-status-on-a-project-card" class="md-nav__link">
+  <a href="#project-and-dataset-relationship" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dataset status on a project card
+        Project and dataset relationship
       
     </span>
   </a>
@@ -521,10 +521,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#next-step" class="md-nav__link">
+  <a href="#before-leaving-a-project" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Next step
+        Before leaving a project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
       
     </span>
   </a>
@@ -1224,10 +1235,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#create-a-new-project" class="md-nav__link">
+  <a href="#create-a-project" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Create a new project
+        Create a project
       
     </span>
   </a>
@@ -1246,10 +1257,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#switch-between-projects" class="md-nav__link">
+  <a href="#switch-projects" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Switch between projects
+        Switch projects
       
     </span>
   </a>
@@ -1268,10 +1279,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#delete-a-project" class="md-nav__link">
+  <a href="#remove-a-project-from-the-active-list" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Delete a project
+        Remove a project from the active list
       
     </span>
   </a>
@@ -1279,10 +1290,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#dataset-status-on-a-project-card" class="md-nav__link">
+  <a href="#project-and-dataset-relationship" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Dataset status on a project card
+        Project and dataset relationship
       
     </span>
   </a>
@@ -1301,10 +1312,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#next-step" class="md-nav__link">
+  <a href="#before-leaving-a-project" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Next step
+        Before leaving a project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
       
     </span>
   </a>
@@ -1332,63 +1354,78 @@
 
 
 <h1 id="projects">Projects</h1>
-<p>Projects keep separate BESS studies organized inside the same user account.</p>
-<p>Each project has its own workspace state, so the dataset and results from one project should not be treated as the active state of another project.</p>
+<p>Projects keep separate BESS studies organized under the signed-in user account.</p>
+<p>Each project has its own project-scoped datasets, optimization workflow state, comparison results, AHP state, PROMETHEE II state, and saved results.</p>
 <h2 id="my-projects-page">My Projects page</h2>
-<p>The <strong>My Projects</strong> page lists the projects available to the signed-in user.</p>
-<p><img alt="My Projects page" src="../assets/my-projects.webp" /></p>
-<p><em>Figure: My Projects page showing a project with an active dataset linked.</em></p>
-<p>A project card can display:</p>
+<p>Open <strong>My Projects</strong> from the sidebar.</p>
+<p>Each project card can show:</p>
 <ul>
-<li>project name</li>
-<li>whether a dataset is linked</li>
-<li>whether the project is ready to open</li>
-<li>last-updated date and time</li>
-<li>project actions</li>
+<li>project name;</li>
+<li>dataset-link status;</li>
+<li>project readiness;</li>
+<li>last-updated date and time;</li>
+<li>actions for opening or editing the project.</li>
 </ul>
-<h2 id="create-a-new-project">Create a new project</h2>
-<p>Select <strong>New Project</strong>.</p>
-<p>The creation form contains:</p>
+<h2 id="create-a-project">Create a project</h2>
+<p>Choose <strong>New Project</strong>.</p>
+<p>Enter:</p>
 <ul>
-<li><strong>Project Name</strong> — required</li>
-<li><strong>Description</strong> — optional</li>
+<li><strong>Project Name</strong> — required, up to 120 characters;</li>
+<li><strong>Description</strong> — optional, up to 500 characters.</li>
 </ul>
-<p>After entering the project information, select <strong>Create</strong>.</p>
-<p>The new project is then added to My Projects.</p>
+<p>Choose <strong>Create</strong>.</p>
+<p>The new project is added to the project list.</p>
 <h2 id="open-a-project">Open a project</h2>
-<p>Select <strong>Open Project</strong> on the required project card.</p>
-<p>Opening a project makes it the active workspace and allows the project-specific pages such as Dashboard, Dataset, Optimization, Decision, and Results to be used.</p>
-<p>The current project name is shown in the workspace header.</p>
-<h2 id="switch-between-projects">Switch between projects</h2>
-<p>Use <strong>My Projects</strong> or the project-switch control in the application header to move to another project.</p>
-<p>When switching projects, always check the active project name before uploading data or starting an optimization.</p>
-<p>Project-specific information is intended to remain separated between projects.</p>
-<h2 id="rename-or-edit-a-project">Rename or edit a project</h2>
-<p>Select <strong>Rename / Edit</strong> on the project card.</p>
-<p>The same project form is opened so the project name and description can be updated.</p>
-<p>Select <strong>Save</strong> to keep the changes.</p>
-<h2 id="delete-a-project">Delete a project</h2>
-<p>Select <strong>Delete</strong> on the project card.</p>
-<p>The platform displays a confirmation dialog before the delete action is performed.</p>
-<p>Use this action carefully when the project contains study data or results that may still be required.</p>
-<h2 id="dataset-status-on-a-project-card">Dataset status on a project card</h2>
-<p>A project card can show:</p>
+<p>Choose <strong>Open Project</strong> on the required project card.</p>
+<p>Opening the project makes it the current workspace. Project-specific pages such as Dashboard, Dataset, Optimization, Decision, and Results then refer to that project.</p>
+<p>Always check the project name shown in the application header before uploading data or starting a new calculation.</p>
+<h2 id="switch-projects">Switch projects</h2>
+<p>You can switch projects from <strong>My Projects</strong> or the project-switch control in the application header.</p>
+<p>When you switch projects:</p>
 <ul>
-<li><strong>Dataset linked</strong> — the project currently references an active dataset.</li>
-<li><strong>No dataset</strong> — no active dataset is linked to the project.</li>
+<li>the active project changes;</li>
+<li>project-specific dataset and result state changes with it;</li>
+<li>the application should not display Project A's scientific state as the current state of Project B.</li>
 </ul>
-<p>A project can be opened even when no dataset is linked, but a valid active dataset is required before the main optimization workflows can be performed.</p>
+<p>See <a href="../further-information/#project-switching-behaviour">Further Information</a> for more detail.</p>
+<h2 id="rename-or-edit-a-project">Rename or edit a project</h2>
+<p>Choose <strong>Rename / Edit</strong> on a project card.</p>
+<p>Update the project name or description, then choose <strong>Save</strong>.</p>
+<p>Editing the project name or description does not itself recalculate scientific results.</p>
+<h2 id="remove-a-project-from-the-active-list">Remove a project from the active list</h2>
+<p>The current interface presents a <strong>Delete</strong> action with a confirmation dialog.</p>
+<p>In the current backend behavior, this action archives the project so that it is removed from the normal active-project list rather than immediately hard-deleting its stored scientific history.</p>
+<p>Use this action carefully if the project may still be required later.</p>
+<h2 id="project-and-dataset-relationship">Project and dataset relationship</h2>
+<p>A project can have multiple registered datasets, but only one dataset is active at a time.</p>
+<p>The active dataset is the dataset used by new project calculations.</p>
+<p>Changing the active dataset can make existing optimization or decision results no longer current because those results were produced from a different input dataset.</p>
 <h2 id="recommended-project-organization">Recommended project organization</h2>
-<p>Use separate projects when the study scenario is different. For example:</p>
+<p>Create different projects when the study scenario is meaningfully different. Examples include:</p>
 <ul>
 <li>Base Case</li>
 <li>High EV Demand</li>
-<li>Alternative Tariff Study</li>
 <li>Future Scenario</li>
+<li>Alternative Tariff Study</li>
+<li>Sensitivity Study</li>
 </ul>
-<p>This helps prevent settings and results from different studies being mixed.</p>
-<h2 id="next-step">Next step</h2>
-<p>After opening a project, continue to <strong><a href="../csv-format/">CSV Data Format</a></strong> to prepare the input data, then use <strong><a href="../datasets/">Dataset Management</a></strong> to upload it.</p>
+<p>This keeps datasets, settings, and scientific results easier to interpret.</p>
+<h2 id="before-leaving-a-project">Before leaving a project</h2>
+<p>Check the workspace persistence indicator in the application.</p>
+<p>Typical persistence states include:</p>
+<ul>
+<li><strong>Persistence: Saving…</strong></li>
+<li><strong>Persistence: Saved</strong></li>
+<li><strong>Persistence: Save failed</strong></li>
+<li><strong>Persistence: Local</strong></li>
+</ul>
+<p>These are explained in <a href="../further-information/#persistence-availability">Further Information</a>.</p>
+<h2 id="next">Next</h2>
+<p>After opening the required project, continue to:</p>
+<ul>
+<li><a href="../csv-format/">CSV Data Format</a> to prepare input data;</li>
+<li><a href="../datasets/">Dataset Management</a> to upload or select data.</li>
+</ul>
 
 
 

@@ -667,6 +667,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#single-battery-optimization" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -689,10 +700,65 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#choosing-the-appropriate-mode" class="md-nav__link">
+  <a href="#current-battery-catalogue" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Choosing the Appropriate Mode
+        Current battery catalogue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference-dispatch-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reference dispatch strategy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#core-bess-operating-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Core BESS operating assumptions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technical-acceptance-thresholds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technical acceptance thresholds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-mode-should-i-choose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which mode should I choose?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
       
     </span>
   </a>
@@ -1147,6 +1213,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#single-battery-optimization" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1169,10 +1246,65 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#choosing-the-appropriate-mode" class="md-nav__link">
+  <a href="#current-battery-catalogue" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Choosing the Appropriate Mode
+        Current battery catalogue
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference-dispatch-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reference dispatch strategy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#core-bess-operating-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Core BESS operating assumptions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technical-acceptance-thresholds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technical acceptance thresholds
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#which-mode-should-i-choose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which mode should I choose?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
       
     </span>
   </a>
@@ -1200,10 +1332,198 @@
 
 
 <h1 id="optimization-modes">Optimization Modes</h1>
-<p>Learn the difference between Single Battery Optimization and Battery Comparison.</p>
+<p>The Optimization page lets you choose between two scientifically different workflows:</p>
+<ol>
+<li><strong>Single Battery Optimization</strong></li>
+<li><strong>Battery Comparison</strong></li>
+</ol>
+<p>Selecting a mode only prepares the workflow. It does not start the GA immediately.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>Before either workflow can run, make sure:</p>
+<ul>
+<li>a project is open;</li>
+<li>an active dataset is selected;</li>
+<li>the dataset is available;</li>
+<li>another conflicting optimization is not already running;</li>
+<li>the <strong>Reference Strategy</strong> is selected.</li>
+</ul>
+<p>The current <strong>Modified Strategy</strong> is not scientifically connected to the optimization backend and is therefore blocked for scientific runs.</p>
 <h2 id="single-battery-optimization">Single Battery Optimization</h2>
+<p>Choose this when you want to optimize one selected fixed battery alternative.</p>
+<p>The GA searches for:</p>
+<ul>
+<li><strong>BESS energy capacity</strong></li>
+<li><strong>peak-support percentage</strong></li>
+</ul>
+<p>The selected battery's technical and economic properties remain fixed during that run.</p>
+<p>This workflow does <strong>not</strong> continue to AHP or PROMETHEE II.</p>
+<p>See <a href="../single-optimization/">Single Battery Optimization</a>.</p>
 <h2 id="battery-comparison">Battery Comparison</h2>
-<h2 id="choosing-the-appropriate-mode">Choosing the Appropriate Mode</h2>
+<p>Choose this when you want to evaluate multiple battery alternatives and obtain a final ranking.</p>
+<p>Each enabled battery is optimized independently using a fixed-type GA.</p>
+<p>The comparison workflow is:</p>
+<p><strong>Battery 1 GA</strong><br />
+<strong>Battery 2 GA</strong><br />
+<strong>Battery 3 GA</strong><br />
+<strong>Battery 4 GA</strong><br />
+→ <strong>Comparison Summary</strong><br />
+→ <strong>AHP</strong><br />
+→ <strong>PROMETHEE II</strong><br />
+→ <strong>Final Recommendation</strong></p>
+<p>PROMETHEE II ranks the resulting GA-optimized designs. It does not size the batteries.</p>
+<p>See <a href="../battery-comparison/">Battery Comparison</a>.</p>
+<h2 id="current-battery-catalogue">Current battery catalogue</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Catalogue name</th>
+<th style="text-align: right;">Price (LKR/kWh)</th>
+<th style="text-align: right;">Rated cycle life</th>
+<th style="text-align: right;">Charge efficiency</th>
+<th style="text-align: right;">Discharge efficiency</th>
+<th style="text-align: right;">Weight density (kg/kWh)</th>
+<th style="text-align: right;">Warranty (years)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type 1</strong></td>
+<td>Low-cost</td>
+<td style="text-align: right;">45,000</td>
+<td style="text-align: right;">5,000</td>
+<td style="text-align: right;">0.920</td>
+<td style="text-align: right;">0.920</td>
+<td style="text-align: right;">10.0</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td><strong>Type 2</strong></td>
+<td>Medium-low</td>
+<td style="text-align: right;">55,000</td>
+<td style="text-align: right;">6,500</td>
+<td style="text-align: right;">0.935</td>
+<td style="text-align: right;">0.935</td>
+<td style="text-align: right;">8.5</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td><strong>Type 3</strong></td>
+<td>Medium</td>
+<td style="text-align: right;">65,000</td>
+<td style="text-align: right;">8,000</td>
+<td style="text-align: right;">0.950</td>
+<td style="text-align: right;">0.950</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td><strong>Type 4</strong></td>
+<td>High</td>
+<td style="text-align: right;">75,000</td>
+<td style="text-align: right;">9,500</td>
+<td style="text-align: right;">0.960</td>
+<td style="text-align: right;">0.960</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: right;">15</td>
+</tr>
+</tbody>
+</table>
+<p>The UI usually displays the alternatives as Type 1 to Type 4.</p>
+<p>Round-trip efficiency is derived from charge and discharge efficiency:</p>
+<pre><code class="language-text">RTE = charge efficiency × discharge efficiency
+</code></pre>
+<h2 id="reference-dispatch-strategy">Reference dispatch strategy</h2>
+<p>The current scientific workflow uses the Reference Strategy.</p>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Time</th>
+<th>Main behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Off-peak 1</strong></td>
+<td>00:00–05:30</td>
+<td>EV supplied by BESS then grid; BESS discharge allowed</td>
+</tr>
+<tr>
+<td><strong>Day</strong></td>
+<td>05:30–18:30</td>
+<td>EV supplied by PV then grid; excess PV charges BESS then exports</td>
+</tr>
+<tr>
+<td><strong>Peak</strong></td>
+<td>18:30–22:30</td>
+<td>EV supplied by BESS then grid using peak-share control</td>
+</tr>
+<tr>
+<td><strong>Off-peak 2</strong></td>
+<td>22:30–24:00</td>
+<td>EV supplied by BESS then grid; BESS discharge allowed</td>
+</tr>
+</tbody>
+</table>
+<p>In the current reference implementation, PV is not explicitly dispatched during the off-peak and peak periods. The application warns about this behavior in the dispatch review.</p>
+<h2 id="core-bess-operating-assumptions">Core BESS operating assumptions</h2>
+<p>The reference evaluator uses:</p>
+<ul>
+<li>minimum SOC: <strong>10%</strong></li>
+<li>maximum SOC: <strong>90%</strong></li>
+<li>initial SOC: <strong>50%</strong></li>
+<li>C-rate: <strong>1</strong></li>
+</ul>
+<p>These are scientific reference assumptions rather than normal user-editable fields in the current workflow.</p>
+<h2 id="technical-acceptance-thresholds">Technical acceptance thresholds</h2>
+<p>The current reference evaluation uses these technical thresholds:</p>
+<ul>
+<li>peak-support success: at least <strong>95%</strong></li>
+<li>PV self-consumption: at least <strong>40%</strong></li>
+</ul>
+<p>These are used when evaluating candidate performance.</p>
+<h2 id="which-mode-should-i-choose">Which mode should I choose?</h2>
+<table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Recommended mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Optimize one known battery</td>
+<td>Single Battery Optimization</td>
+</tr>
+<tr>
+<td>Compare battery technologies</td>
+<td>Battery Comparison</td>
+</tr>
+<tr>
+<td>Use AHP criteria weights</td>
+<td>Battery Comparison</td>
+</tr>
+<tr>
+<td>Obtain PROMETHEE II ranking</td>
+<td>Battery Comparison</td>
+</tr>
+<tr>
+<td>Obtain final recommended battery type</td>
+<td>Battery Comparison</td>
+</tr>
+<tr>
+<td>Inspect one battery's operational profiles</td>
+<td>Single Battery Optimization</td>
+</tr>
+</tbody>
+</table>
+<h2 id="next">Next</h2>
+<p>Choose:</p>
+<ul>
+<li><a href="../single-optimization/">Single Battery Optimization</a>, or</li>
+<li><a href="../battery-comparison/">Battery Comparison</a>.</li>
+</ul>
 
 
 

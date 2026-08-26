@@ -1027,24 +1027,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Glossary
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -1061,47 +1043,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#technical-terms" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Technical Terms
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#abbreviations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Abbreviations
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -1127,36 +1068,6 @@
     
   
   
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#technical-terms" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Technical Terms
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#abbreviations" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Abbreviations
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
 </nav>
                   </div>
                 </div>
@@ -1176,9 +1087,177 @@
 
 
 <h1 id="glossary">Glossary</h1>
-<p>Definitions of the main technical terms and abbreviations used in the BESS Decision Studio.</p>
-<h2 id="technical-terms">Technical Terms</h2>
-<h2 id="abbreviations">Abbreviations</h2>
+<p>This glossary defines the main terms and abbreviations used in BESS Decision Studio.</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Active dataset</strong></td>
+<td>The project dataset currently selected as the input for new calculations.</td>
+</tr>
+<tr>
+<td><strong>AHP</strong></td>
+<td>Analytic Hierarchy Process; the method used to calculate the relative weights of the five decision criteria.</td>
+</tr>
+<tr>
+<td><strong>Annualized total cost</strong></td>
+<td>Lifecycle-equivalent annual cost used as the cost criterion in the current decision model.</td>
+</tr>
+<tr>
+<td><strong>BESS</strong></td>
+<td>Battery Energy Storage System.</td>
+</tr>
+<tr>
+<td><strong>CAPEX</strong></td>
+<td>Capital expenditure; the initial investment cost of the BESS.</td>
+</tr>
+<tr>
+<td><strong>Checkpoint</strong></td>
+<td>Saved optimization state at a safe generation boundary that can be validated for recovery.</td>
+</tr>
+<tr>
+<td><strong>CI</strong></td>
+<td>Consistency Index used in the AHP consistency calculation.</td>
+</tr>
+<tr>
+<td><strong>Comparison Mode</strong></td>
+<td>Workflow that runs a fixed-type GA for multiple battery alternatives before AHP and PROMETHEE II ranking.</td>
+</tr>
+<tr>
+<td><strong>CR</strong></td>
+<td>Consistency Ratio in AHP. The current workflow requires CR ≤ 0.10 before the weights can be accepted.</td>
+</tr>
+<tr>
+<td><strong>Cycle-based life</strong></td>
+<td>Estimated service life derived from rated cycle life and simulated annual equivalent cycling.</td>
+</tr>
+<tr>
+<td><strong>Decision matrix</strong></td>
+<td>Table of criterion values for alternatives used by PROMETHEE II.</td>
+</tr>
+<tr>
+<td><strong>Dispatch strategy</strong></td>
+<td>Rules that determine how PV, BESS, grid import, and export are used during simulation.</td>
+</tr>
+<tr>
+<td><strong>EFC / equivalent cycles</strong></td>
+<td>Equivalent battery cycling measure calculated from the battery operating profile.</td>
+</tr>
+<tr>
+<td><strong>EV</strong></td>
+<td>Electric Vehicle. In dataset pages, EV usually refers to EV charging demand.</td>
+</tr>
+<tr>
+<td><strong>Export tariff</strong></td>
+<td>Revenue rate applied to exported electrical energy in the economic model.</td>
+</tr>
+<tr>
+<td><strong>GA</strong></td>
+<td>Genetic Algorithm; the optimization method used to search BESS capacity and peak-support percentage.</td>
+</tr>
+<tr>
+<td><strong>Grid import</strong></td>
+<td>Electrical energy or power supplied from the grid to the system.</td>
+</tr>
+<tr>
+<td><strong>High</strong></td>
+<td>Current catalogue name of Type 4.</td>
+</tr>
+<tr>
+<td><strong>kW</strong></td>
+<td>Kilowatt; unit of power.</td>
+</tr>
+<tr>
+<td><strong>kWh</strong></td>
+<td>Kilowatt-hour; unit of energy.</td>
+</tr>
+<tr>
+<td><strong>LKR</strong></td>
+<td>Sri Lankan Rupee, used for cost values in the application.</td>
+</tr>
+<tr>
+<td><strong>Negative flow</strong></td>
+<td>PROMETHEE II incoming preference flow; how strongly other ranked alternatives outrank an alternative on average.</td>
+</tr>
+<tr>
+<td><strong>Net flow</strong></td>
+<td>PROMETHEE II score calculated as positive flow minus negative flow. Higher net flow gives a better rank.</td>
+</tr>
+<tr>
+<td><strong>O&amp;M</strong></td>
+<td>Operation and Maintenance. Annual O&amp;M remains part of lifecycle economics but is not a separate current AHP/PROMETHEE criterion.</td>
+</tr>
+<tr>
+<td><strong>Peak support</strong></td>
+<td>Percentage control variable describing the targeted BESS contribution during the defined peak-support period.</td>
+</tr>
+<tr>
+<td><strong>Positive flow</strong></td>
+<td>PROMETHEE II outgoing preference flow; how strongly an alternative outranks the others on average.</td>
+</tr>
+<tr>
+<td><strong>Project</strong></td>
+<td>User-owned study workspace containing project-specific datasets, optimization state, and results.</td>
+</tr>
+<tr>
+<td><strong>PROMETHEE II</strong></td>
+<td>Preference Ranking Organization Method for Enrichment Evaluations II; the outranking method used to rank the GA-optimized battery alternatives.</td>
+</tr>
+<tr>
+<td><strong>PV</strong></td>
+<td>Photovoltaic generation.</td>
+</tr>
+<tr>
+<td><strong>PV self-consumption</strong></td>
+<td>Portion of PV generation used within the system rather than exported, according to the model's calculation.</td>
+</tr>
+<tr>
+<td><strong>RI</strong></td>
+<td>Random Index used in the AHP consistency ratio calculation. The current five-criterion model uses RI = 1.12.</td>
+</tr>
+<tr>
+<td><strong>Round-trip efficiency (RTE)</strong></td>
+<td>Combined battery charge and discharge efficiency. In the current catalogue, RTE = eta_ch × eta_dis.</td>
+</tr>
+<tr>
+<td><strong>Single Battery Optimization</strong></td>
+<td>Workflow that optimizes one selected fixed battery and ends with its GA result.</td>
+</tr>
+<tr>
+<td><strong>SOC</strong></td>
+<td>State of Charge; stored battery energy expressed as a percentage of battery capacity.</td>
+</tr>
+<tr>
+<td><strong>Stale result</strong></td>
+<td>Saved result that no longer matches the current upstream dataset/configuration/revision and should not be treated as the current decision.</td>
+</tr>
+<tr>
+<td><strong>Type 1</strong></td>
+<td>Low-cost battery alternative in the current catalogue.</td>
+</tr>
+<tr>
+<td><strong>Type 2</strong></td>
+<td>Medium-low battery alternative in the current catalogue.</td>
+</tr>
+<tr>
+<td><strong>Type 3</strong></td>
+<td>Medium battery alternative in the current catalogue.</td>
+</tr>
+<tr>
+<td><strong>Type 4</strong></td>
+<td>High battery alternative in the current catalogue.</td>
+</tr>
+<tr>
+<td><strong>Warranty</strong></td>
+<td>Manufacturer/catalogue warranty period. It is not the same as calculated cycle-based life.</td>
+</tr>
+</tbody>
+</table>
 
 
 
