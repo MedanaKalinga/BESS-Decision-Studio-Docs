@@ -1,1 +1,73 @@
-site_name: My Docs
+site_name: BESS Decision Studio Documentation
+site_description: User documentation for the BESS Optimization and Decision Platform
+
+site_url: https://MedanaKalinga.github.io/BESS-Decision-Studio-Docs/
+
+repo_url: https://github.com/MedanaKalinga/BESS-Decision-Studio-Docs
+repo_name: BESS-Decision-Studio-Docs
+
+theme:
+  name: material
+
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: light green
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: lime
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+
+  - Getting Started:
+      - Quick Start: getting-started.md
+      - Projects: projects.md
+
+  - Input Data:
+      - CSV Data Format: csv-format.md
+      - Dataset Management: datasets.md
+      - Data Explorer: data-explorer.md
+
+  - Optimization:
+      - Optimization Modes: optimization-modes.md
+      - Single Battery Optimization: single-optimization.md
+      - Battery Comparison: battery-comparison.md
+
+  - Decision Making:
+      - AHP Criteria Weighting: ahp.md
+      - PROMETHEE II Ranking: promethee.md
+
+  - Results:
+      - Final Recommendation & Detailed Results: final-results.md
+
+  - Saving & Recovery:
+      - Run Recovery: recovery.md
+
+  - Further Information: further-information.md
+
+  - Glossary: glossary.md
