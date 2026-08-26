@@ -1,0 +1,22 @@
+{
+  "markdown_pages": [
+    "ahp.md",
+    "battery-comparison.md",
+    "csv-format.md",
+    "data-explorer.md",
+    "datasets.md",
+    "final-results.md",
+    "further-information.md",
+    "getting-started.md",
+    "glossary.md",
+    "index.md",
+    "optimization-modes.md",
+    "projects.md",
+    "promethee.md",
+    "recovery.md",
+    "single-optimization.md"
+  ],
+  "sample_csv_rows": 96,
+  "figure_references": [],
+  "broken_internal_links": []
+}
