@@ -322,10 +322,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#about-this-guide" class="md-nav__link">
+  <a href="#what-the-platform-does" class="md-nav__link">
     <span class="md-ellipsis">
       
-        About This Guide
+        What the platform does
       
     </span>
   </a>
@@ -333,10 +333,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#platform-workflow" class="md-nav__link">
+  <a href="#overall-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Platform Workflow
+        Overall workflow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#main-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Main workspace
       
     </span>
   </a>
@@ -347,7 +358,18 @@
   <a href="#documentation-sections" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Documentation Sections
+        Documentation sections
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#start-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Start here
       
     </span>
   </a>
@@ -1145,10 +1167,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#about-this-guide" class="md-nav__link">
+  <a href="#what-the-platform-does" class="md-nav__link">
     <span class="md-ellipsis">
       
-        About This Guide
+        What the platform does
       
     </span>
   </a>
@@ -1156,10 +1178,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#platform-workflow" class="md-nav__link">
+  <a href="#overall-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Platform Workflow
+        Overall workflow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#main-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Main workspace
       
     </span>
   </a>
@@ -1170,7 +1203,18 @@
   <a href="#documentation-sections" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Documentation Sections
+        Documentation sections
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#start-here" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Start here
       
     </span>
   </a>
@@ -1198,10 +1242,103 @@
 
 
 <h1 id="bess-decision-studio-documentation">BESS Decision Studio Documentation</h1>
-<p>Welcome to the user documentation for the BESS Optimization and Decision Platform.</p>
-<h2 id="about-this-guide">About This Guide</h2>
-<h2 id="platform-workflow">Platform Workflow</h2>
-<h2 id="documentation-sections">Documentation Sections</h2>
+<p>Welcome to the official user guide for <strong>BESS Decision Studio</strong>, a web-based workspace for preparing PV and EV datasets, performing battery energy storage system (BESS) optimization, comparing battery alternatives, and producing a final decision using AHP and PROMETHEE II.</p>
+<p>This guide is written for users who want to operate the platform without needing to understand its source code.</p>
+<h2 id="what-the-platform-does">What the platform does</h2>
+<p>BESS Decision Studio keeps the main parts of a study inside one project workspace:</p>
+<ul>
+<li>PV and EV dataset management</li>
+<li>Single-battery GA optimization</li>
+<li>Multi-battery comparison</li>
+<li>AHP criteria weighting</li>
+<li>PROMETHEE II ranking</li>
+<li>Final BESS recommendation</li>
+<li>Saved project results and run recovery</li>
+</ul>
+<h2 id="overall-workflow">Overall workflow</h2>
+<p>The complete comparison workflow is:</p>
+<p><strong>Create or open a project</strong><br />
+→ <strong>Upload and validate a PV/EV dataset</strong><br />
+→ <strong>Choose an optimization workflow</strong><br />
+→ <strong>Run GA optimization</strong><br />
+→ <strong>Review the battery comparison</strong><br />
+→ <strong>Accept AHP criteria weights</strong><br />
+→ <strong>Calculate the PROMETHEE II ranking</strong><br />
+→ <strong>Review the final recommended BESS</strong></p>
+<p>The platform also provides <strong>Single Battery Optimization</strong> when only one battery alternative needs to be optimized. Single optimization does not continue to AHP or PROMETHEE II.</p>
+<h2 id="main-workspace">Main workspace</h2>
+<p>After a project is opened, the Dashboard summarizes the current study state. Depending on the work already completed, it can show the active dataset, latest single optimization, comparison progress, AHP status, PROMETHEE II status, and the current recommendation.</p>
+<p><img alt="Dashboard overview" src="assets/dashboard-overview.webp" /></p>
+<p><em>Figure: Dashboard showing the current project, scientific workflow status, recommendation, dataset summary, and quick actions.</em></p>
+<h2 id="documentation-sections">Documentation sections</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="getting-started/">Getting Started</a></td>
+<td>Sign in, create or open a project, and understand the Dashboard.</td>
+</tr>
+<tr>
+<td><a href="projects/">Projects</a></td>
+<td>Create, open, rename, edit, and delete project workspaces.</td>
+</tr>
+<tr>
+<td><a href="csv-format/">CSV Data Format</a></td>
+<td>Prepare PV and EV input data in the accepted format.</td>
+</tr>
+<tr>
+<td><a href="datasets/">Dataset Management</a></td>
+<td>Upload, select, remove, and manage project datasets.</td>
+</tr>
+<tr>
+<td><a href="data-explorer/">Data Explorer</a></td>
+<td>Review annual and selected-day PV/EV information.</td>
+</tr>
+<tr>
+<td><a href="optimization-modes/">Optimization Modes</a></td>
+<td>Choose between Single Battery Optimization and Battery Comparison.</td>
+</tr>
+<tr>
+<td><a href="single-optimization/">Single Battery Optimization</a></td>
+<td>Configure and run optimization for one battery alternative.</td>
+</tr>
+<tr>
+<td><a href="battery-comparison/">Battery Comparison</a></td>
+<td>Optimize all enabled battery alternatives and compare the results.</td>
+</tr>
+<tr>
+<td><a href="ahp/">AHP Criteria Weighting</a></td>
+<td>Calculate and accept the five decision-criterion weights.</td>
+</tr>
+<tr>
+<td><a href="promethee/">PROMETHEE II Ranking</a></td>
+<td>Rank the GA-optimized alternatives.</td>
+</tr>
+<tr>
+<td><a href="final-results/">Final Recommendation &amp; Detailed Results</a></td>
+<td>Interpret the final BESS recommendation and saved results.</td>
+</tr>
+<tr>
+<td><a href="recovery/">Saving &amp; Recovery</a></td>
+<td>Understand saved progress and optimization recovery.</td>
+</tr>
+<tr>
+<td><a href="further-information/">Further Information</a></td>
+<td>Read additional guidance about important workspace states.</td>
+</tr>
+<tr>
+<td><a href="glossary/">Glossary</a></td>
+<td>Find definitions of the main technical terms and abbreviations.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="start-here">Start here</h2>
+<p>If this is your first time using the platform, continue to <strong><a href="getting-started/">Getting Started</a></strong>.</p>
 
 
 
