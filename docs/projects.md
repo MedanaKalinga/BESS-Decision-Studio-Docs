@@ -1,90 +1,106 @@
 # Projects
 
-Projects keep separate BESS studies organized inside the same user account.
+Projects keep separate BESS studies organized under the signed-in user account.
 
-Each project has its own workspace state, so the dataset and results from one project should not be treated as the active state of another project.
+Each project has its own project-scoped datasets, optimization workflow state, comparison results, AHP state, PROMETHEE II state, and saved results.
 
 ## My Projects page
 
-The **My Projects** page lists the projects available to the signed-in user.
+Open **My Projects** from the sidebar.
 
-![My Projects page](assets/my-projects.webp)
+Each project card can show:
 
-*Figure: My Projects page showing a project with an active dataset linked.*
+- project name;
+- dataset-link status;
+- project readiness;
+- last-updated date and time;
+- actions for opening or editing the project.
 
-A project card can display:
+## Create a project
 
-- project name
-- whether a dataset is linked
-- whether the project is ready to open
-- last-updated date and time
-- project actions
+Choose **New Project**.
 
-## Create a new project
+Enter:
 
-Select **New Project**.
+- **Project Name** — required, up to 120 characters;
+- **Description** — optional, up to 500 characters.
 
-The creation form contains:
+Choose **Create**.
 
-- **Project Name** — required
-- **Description** — optional
-
-After entering the project information, select **Create**.
-
-The new project is then added to My Projects.
+The new project is added to the project list.
 
 ## Open a project
 
-Select **Open Project** on the required project card.
+Choose **Open Project** on the required project card.
 
-Opening a project makes it the active workspace and allows the project-specific pages such as Dashboard, Dataset, Optimization, Decision, and Results to be used.
+Opening the project makes it the current workspace. Project-specific pages such as Dashboard, Dataset, Optimization, Decision, and Results then refer to that project.
 
-The current project name is shown in the workspace header.
+Always check the project name shown in the application header before uploading data or starting a new calculation.
 
-## Switch between projects
+## Switch projects
 
-Use **My Projects** or the project-switch control in the application header to move to another project.
+You can switch projects from **My Projects** or the project-switch control in the application header.
 
-When switching projects, always check the active project name before uploading data or starting an optimization.
+When you switch projects:
 
-Project-specific information is intended to remain separated between projects.
+- the active project changes;
+- project-specific dataset and result state changes with it;
+- the application should not display Project A's scientific state as the current state of Project B.
+
+See [Further Information](further-information.md#project-switching-behaviour) for more detail.
 
 ## Rename or edit a project
 
-Select **Rename / Edit** on the project card.
+Choose **Rename / Edit** on a project card.
 
-The same project form is opened so the project name and description can be updated.
+Update the project name or description, then choose **Save**.
 
-Select **Save** to keep the changes.
+Editing the project name or description does not itself recalculate scientific results.
 
-## Delete a project
+## Remove a project from the active list
 
-Select **Delete** on the project card.
+The current interface presents a **Delete** action with a confirmation dialog.
 
-The platform displays a confirmation dialog before the delete action is performed.
+In the current backend behavior, this action archives the project so that it is removed from the normal active-project list rather than immediately hard-deleting its stored scientific history.
 
-Use this action carefully when the project contains study data or results that may still be required.
+Use this action carefully if the project may still be required later.
 
-## Dataset status on a project card
+## Project and dataset relationship
 
-A project card can show:
+A project can have multiple registered datasets, but only one dataset is active at a time.
 
-- **Dataset linked** — the project currently references an active dataset.
-- **No dataset** — no active dataset is linked to the project.
+The active dataset is the dataset used by new project calculations.
 
-A project can be opened even when no dataset is linked, but a valid active dataset is required before the main optimization workflows can be performed.
+Changing the active dataset can make existing optimization or decision results no longer current because those results were produced from a different input dataset.
 
 ## Recommended project organization
 
-Use separate projects when the study scenario is different. For example:
+Create different projects when the study scenario is meaningfully different. Examples include:
 
 - Base Case
 - High EV Demand
-- Alternative Tariff Study
 - Future Scenario
+- Alternative Tariff Study
+- Sensitivity Study
 
-This helps prevent settings and results from different studies being mixed.
+This keeps datasets, settings, and scientific results easier to interpret.
 
-## Next step
+## Before leaving a project
 
-After opening a project, continue to **[CSV Data Format](csv-format.md)** to prepare the input data, then use **[Dataset Management](datasets.md)** to upload it.
+Check the workspace persistence indicator in the application.
+
+Typical persistence states include:
+
+- **Persistence: Saving…**
+- **Persistence: Saved**
+- **Persistence: Save failed**
+- **Persistence: Local**
+
+These are explained in [Further Information](further-information.md#persistence-availability).
+
+## Next
+
+After opening the required project, continue to:
+
+- [CSV Data Format](csv-format.md) to prepare input data;
+- [Dataset Management](datasets.md) to upload or select data.

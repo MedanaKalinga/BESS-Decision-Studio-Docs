@@ -1,48 +1,109 @@
 # Getting Started
 
-This section explains the shortest path from opening BESS Decision Studio to starting a study.
+This page gives the shortest path from opening BESS Decision Studio to completing a first study.
 
-## 1. Create an account or sign in
+## 1. Create an account
 
-From the public landing page, choose **Get Started** to create an account or **Sign In** if an account already exists.
+From the public landing page, choose **Get Started** to create an account.
 
-When creating an account, enter:
+The registration form asks for:
 
 - **Display name**
 - **Email**
 - **Password**
 - **Confirm password**
 
-The current registration form requires a password of **8 to 72 characters**. After successful registration, the platform returns to the sign-in form so the new account can be used to enter the workspace.
+The current account rules require a password between **8 and 72 characters**.
+
+After successful registration, the application returns to the sign-in form. Sign in using the email address and password you created.
+
+If you already have an account, choose **Sign In** directly.
 
 ## 2. Open My Projects
 
-After signing in, go to **My Projects**.
+After signing in, open **My Projects**.
 
-A project is the main study workspace. It keeps the selected dataset, optimization settings, GA results, decision-making state, and saved results associated with that study.
+A project is the main study workspace. It keeps project-specific dataset links, optimization settings, scientific results, AHP state, PROMETHEE II state, and saved workflow information separated from other projects.
 
-If no project exists, create one before continuing.
+If you do not yet have a project, create one before continuing.
 
-## 3. Create or open a project
+## 3. Create a project
 
-Choose **New Project** to create a project.
+Choose **New Project** and enter:
 
-Enter:
+- **Project Name** — required;
+- **Description** — optional.
 
-- **Project Name** — required
-- **Description** — optional
+Choose **Create**.
 
-Select **Create**. The project then appears on the My Projects page.
+The project appears in **My Projects** and can then be opened.
 
-If a project already exists, select **Open Project**.
+See [Projects](projects.md) for project switching, editing, and project-state behavior.
 
-For the detailed project controls, see **[Projects](projects.md)**.
+## 4. Upload a dataset
 
-## 4. Use the Dashboard
+Open the project, then choose **Dataset**.
 
-After a project is opened, the Dashboard gives a compact summary of the current workspace.
+For a new study:
 
-Depending on the project state, the top status cards can show:
+1. choose or upload a CSV file;
+2. confirm the PV, EV, timestamp, and optional tariff column mapping;
+3. validate the data;
+4. make sure the required dataset is active.
+
+The platform uses 15-minute data. See [CSV Data Format](csv-format.md) before preparing a new file.
+
+## 5. Choose an optimization path
+
+Open **Optimization**.
+
+The platform offers two paths.
+
+### Single Battery Optimization
+
+Use this when you want to optimize **one selected battery alternative**.
+
+The GA searches for:
+
+- BESS energy capacity;
+- peak-support percentage.
+
+The workflow ends with the result for that battery.
+
+### Battery Comparison
+
+Use this when you want to optimize **multiple fixed battery alternatives** and then determine a final recommendation.
+
+The process is:
+
+**Fixed-type GA for each enabled battery**  
+→ **AHP criteria weighting**  
+→ **PROMETHEE II ranking**  
+→ **Final battery recommendation**
+
+See [Optimization Modes](optimization-modes.md) for the full distinction.
+
+## 6. Follow the comparison decision workflow
+
+When Battery Comparison is used, the scientific sequence is:
+
+1. complete the GA comparison;
+2. review the Comparison Summary;
+3. open AHP;
+4. use the default judgments or customize the pairwise judgments;
+5. ensure the AHP consistency ratio is acceptable;
+6. accept the AHP weights;
+7. allow the application to calculate PROMETHEE II;
+8. review the final recommended BESS;
+9. open Detailed Results if more technical detail is required.
+
+The PROMETHEE II stage ranks the **already GA-optimized alternatives**. It does not calculate a new BESS capacity.
+
+## 7. Use the Dashboard
+
+The Dashboard summarizes the active project.
+
+Depending on what has already been completed, it can show status cards for:
 
 - **Dataset**
 - **Single Optimization**
@@ -50,52 +111,56 @@ Depending on the project state, the top status cards can show:
 - **AHP**
 - **PROMETHEE II**
 
-The Dashboard also provides quick actions for opening the dataset, starting an optimization workflow, configuring AHP, and viewing the final recommendation when those actions are available.
+It can also show:
 
-![Dashboard overview](assets/dashboard-overview.webp)
+- the latest recommendation;
+- optimized capacity comparison;
+- dataset summary;
+- recent results;
+- quick actions.
 
-*Figure: Example Dashboard after dataset, optimization, AHP, and PROMETHEE II results are available.*
+A new project will naturally show fewer completed items than a project with finished scientific results.
 
-### Reading the status cards
+## Common workspace status meanings
 
-Common statuses include:
-
-- **Available** — the required project data is available.
-- **Completed** — the corresponding optimization has finished.
-- **Accepted** — the current AHP weights have been accepted.
-- **Current** — the displayed decision result matches the current project state.
-
-The values shown depend on the active project. A new project will not initially show the completed states shown in the example figure.
-
-## 5. Select the next task
-
-For a new study, the usual next step is **Dataset**.
-
-The complete comparison path is:
-
-1. **Dataset** — upload and validate PV/EV data.
-2. **Optimization** — choose Battery Comparison.
-3. **Battery Comparison** — optimize the enabled fixed battery alternatives.
-4. **AHP** — review or customize the pairwise judgments and accept consistent weights.
-5. **PROMETHEE II** — rank the GA-optimized alternatives.
-6. **Results** — review the final recommendation and detailed results.
-
-If only one battery alternative needs to be optimized, select **Single Battery Optimization** instead. This workflow produces a GA result for one battery and does not continue to AHP or PROMETHEE II.
-
-## 6. Main workspace navigation
-
-The authenticated workspace uses these main navigation areas:
-
-| Navigation item | Use |
+| Status | Meaning |
 |---|---|
-| **Dashboard** | View the current project state and quick actions. |
-| **My Projects** | Create, open, edit, or delete project workspaces. |
-| **Dataset** | Upload, validate, select, and explore PV/EV datasets. |
-| **Optimization** | Choose Single Battery Optimization or Battery Comparison. |
-| **Decision** | Continue the AHP and PROMETHEE II decision process. |
-| **Results** | Review saved single-GA results and final decision results. |
-| **Documentation** | Open the user documentation once the application link is connected. |
+| **Available / Ready** | Required project data is currently available. |
+| **Completed** | The corresponding optimization stage has completed. |
+| **Accepted** | The current AHP judgments and calculated weights have been accepted. |
+| **Current** | The result matches the current project inputs and scientific revision. |
+| **Stale / Outdated** | An upstream input or configuration has changed, so the saved result should not be treated as current. |
+| **Resuming** | A recoverable optimization is being resumed from a saved checkpoint. |
+| **Resume blocked** | A saved optimization cannot be safely resumed because a required validation check failed. |
 
-## Next step
+## Main navigation
 
-Continue to **[Projects](projects.md)** if you want to understand project workspaces, or go to **[CSV Data Format](csv-format.md)** when preparing input data.
+| Navigation item | What to use it for |
+|---|---|
+| **Dashboard** | Project overview and quick actions |
+| **My Projects** | Project management and switching |
+| **Dataset** | Dataset upload, selection, validation, and exploration |
+| **Optimization** | Single or comparison workflow selection |
+| **Decision** | AHP / PROMETHEE II continuation for the current comparison |
+| **Results** | Saved single results and final decision results |
+| **Documentation** | User guide |
+
+## Quick-start checklist
+
+Before starting a comparison run, check that:
+
+- [ ] you are signed in;
+- [ ] the correct project is open;
+- [ ] the correct dataset is active and available;
+- [ ] the Reference Strategy is selected;
+- [ ] at least two battery alternatives are enabled;
+- [ ] search bounds and GA settings are valid;
+- [ ] economic settings are reviewed;
+- [ ] the Review step shows no blocking validation message.
+
+## Next
+
+Continue with:
+
+- [Projects](projects.md) if you need to organize studies; or
+- [CSV Data Format](csv-format.md) if you are preparing input data.
