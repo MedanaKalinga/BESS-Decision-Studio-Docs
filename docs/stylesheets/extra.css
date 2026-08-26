@@ -1,0 +1,174 @@
+
+/* =========================================================
+   BESS Decision Studio Documentation
+   Navigation and theme refinements
+   ========================================================= */
+
+:root {
+  --bess-accent: #8bd450;
+  --bess-accent-soft: rgba(139, 212, 80, 0.14);
+  --bess-border-light: rgba(15, 23, 42, 0.12);
+  --bess-border-dark: rgba(148, 163, 184, 0.18);
+}
+
+/* Slightly improve the overall document width/readability */
+.md-grid {
+  max-width: 92rem;
+}
+
+/* ---------------------------------------------------------
+   LEFT SIDEBAR
+   --------------------------------------------------------- */
+
+.md-sidebar--primary .md-sidebar__scrollwrap {
+  padding-right: 0.35rem;
+}
+
+/* Documentation/site title */
+.md-nav--primary > .md-nav__title {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+/* Main group headings such as Getting Started / Input Data */
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  margin-top: 0.9rem;
+  margin-bottom: 0.28rem;
+  padding: 0.42rem 0.55rem;
+  border-radius: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 1;
+}
+
+/* Normal sidebar links */
+.md-nav--primary .md-nav__item:not(.md-nav__item--section) > .md-nav__link {
+  margin: 0.08rem 0;
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.38rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* Active topic */
+.md-nav--primary .md-nav__link--active {
+  color: var(--bess-accent) !important;
+  background: var(--bess-accent-soft);
+  font-weight: 750 !important;
+}
+
+/* Hover state */
+.md-nav--primary .md-nav__link:hover {
+  color: var(--bess-accent);
+}
+
+/* Improve spacing of nested navigation */
+.md-nav--primary .md-nav {
+  padding-left: 0.22rem;
+}
+
+/* Small vertical accent for active navigation item */
+.md-nav--primary .md-nav__link--active {
+  border-left: 3px solid var(--bess-accent);
+}
+
+/* ---------------------------------------------------------
+   LIGHT THEME
+   --------------------------------------------------------- */
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f8fafc;
+  --md-default-fg-color: #172033;
+  --md-default-fg-color--light: #526072;
+  --md-primary-fg-color: #111827;
+  --md-accent-fg-color: #5f9f2f;
+}
+
+[data-md-color-scheme="default"] .md-sidebar--primary {
+  border-right: 1px solid var(--bess-border-light);
+}
+
+[data-md-color-scheme="default"]
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  color: #334155;
+  background: #eef2f6;
+}
+
+[data-md-color-scheme="default"]
+.md-nav--primary .md-nav__item:not(.md-nav__item--section) > .md-nav__link {
+  color: #475569;
+}
+
+/* ---------------------------------------------------------
+   DARK THEME
+   --------------------------------------------------------- */
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #07111d;
+  --md-default-fg-color: #f2f6fa;
+  --md-default-fg-color--light: #aab8c8;
+  --md-primary-fg-color: #081522;
+  --md-accent-fg-color: #9bef4a;
+}
+
+[data-md-color-scheme="slate"] .md-sidebar--primary {
+  border-right: 1px solid var(--bess-border-dark);
+}
+
+[data-md-color-scheme="slate"]
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  color: #d9e4ee;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+[data-md-color-scheme="slate"]
+.md-nav--primary .md-nav__item:not(.md-nav__item--section) > .md-nav__link {
+  color: #aebdcc;
+}
+
+/* ---------------------------------------------------------
+   PAGE CONTENT
+   --------------------------------------------------------- */
+
+.md-content h1 {
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.md-content h2 {
+  margin-top: 2rem;
+  font-weight: 750;
+}
+
+.md-content h3 {
+  font-weight: 700;
+}
+
+/* Better table readability */
+.md-typeset table:not([class]) {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+/* Keep the theme switch visible and easy to use */
+.md-header__option {
+  margin-left: 0.25rem;
+}
+
+/* Mobile navigation remains compact */
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary .md-nav__item--section > .md-nav__link {
+    font-size: 0.74rem;
+  }
+
+  .md-nav--primary .md-nav__item:not(.md-nav__item--section) > .md-nav__link {
+    font-size: 0.82rem;
+  }
+}
